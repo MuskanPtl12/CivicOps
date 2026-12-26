@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "civicops"
+version = "0.1.0"
+description = "Enterprise Service Operations and SLA Risk Intelligence Platform"
+requires-python = ">=3.12,<3.13"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+]
